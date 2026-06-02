@@ -22,6 +22,7 @@ A modern and responsive web application for **choosing dinner randomly** and dis
 * HTML
 * CSS
 * Bootstrap
+* javascript
 
 ---
 
